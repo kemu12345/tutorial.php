@@ -1,0 +1,1 @@
+<?php echo "Your OTP: <strong>" . rand(100000, 999999) . "</strong>"; ?>
